@@ -2,15 +2,11 @@
 {
     partial class Form1
     {
-        /// <summary>
-        /// Обязательная переменная конструктора.
-        /// </summary>
+        
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Освободить все используемые ресурсы.
-        /// </summary>
-        /// <param name="disposing">истинно, если управляемый ресурс должен быть удален; иначе ложно.</param>
+       
+       
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -456,7 +452,7 @@
             // показатьToolStripMenuItem
             // 
             this.показатьToolStripMenuItem.Name = "показатьToolStripMenuItem";
-            this.показатьToolStripMenuItem.Size = new System.Drawing.Size(189, 34);
+            this.показатьToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
             this.показатьToolStripMenuItem.Text = "Показать";
             this.показатьToolStripMenuItem.Click += new System.EventHandler(this.показатьToolStripMenuItem_Click);
             // 
